@@ -1,0 +1,11 @@
+{
+    "name": "desa-kampung-jawa/sistem-informasi",
+    "description": "Sistem Informasi Pelayanan Administrasi Desa Kampung Jawa",
+    "type": "project",
+    "require": {
+        "dompdf/dompdf": "^2.0"
+    },
+    "config": {
+        "vendor-dir": "vendor"
+    }
+}
